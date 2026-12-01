@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|d:\\c# projects\\route-academy\\c# oop\\oop-02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|d:\\c# projects\\route-academy\\c# oop\\oop-02\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|solutionrelative:deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|d:\\c# projects\\route-academy\\c# oop\\oop-02\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|solutionrelative:shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|d:\\c# projects\\route-academy\\c# oop\\oop-02\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|solutionrelative:standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|d:\\c# projects\\route-academy\\c# oop\\oop-02\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|solutionrelative:expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|d:\\c# projects\\route-academy\\c# oop\\oop-02\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|solutionrelative:internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|d:\\c# projects\\route-academy\\c# oop\\oop-02\\deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8AB07B1-5067-8256-C24A-1294F0CA9F9D}|OOP-02.csproj|solutionrelative:deliveryaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:07:54.937Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InternationalShipment.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\InternationalShipment.cs",
+              "RelativeDocumentMoniker": "InternationalShipment.cs",
+              "ToolTip": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\InternationalShipment.cs",
+              "RelativeToolTip": "InternationalShipment.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADYAAAAaAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T05:02:36.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExpressShipment.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\ExpressShipment.cs",
+              "RelativeDocumentMoniker": "ExpressShipment.cs",
+              "ToolTip": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\ExpressShipment.cs",
+              "RelativeToolTip": "ExpressShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwCkAAADlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:46:37.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StandardShipment.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\StandardShipment.cs",
+              "RelativeDocumentMoniker": "StandardShipment.cs",
+              "ToolTip": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\StandardShipment.cs",
+              "RelativeToolTip": "StandardShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAADLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:42:39.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "DeliveryCenter.cs",
+              "ToolTip": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\DeliveryCenter.cs",
+              "RelativeToolTip": "DeliveryCenter.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwEwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:25:59.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\Shipment.cs",
+              "RelativeDocumentMoniker": "Shipment.cs",
+              "ToolTip": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\Shipment.cs",
+              "RelativeToolTip": "Shipment.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wIAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:25:36.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeliveryAddress.cs",
+              "DocumentMoniker": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\DeliveryAddress.cs",
+              "RelativeDocumentMoniker": "DeliveryAddress.cs",
+              "ToolTip": "D:\\C# Projects\\Route-academy\\C# OOP\\OOP-02\\DeliveryAddress.cs",
+              "RelativeToolTip": "DeliveryAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:25:54.055Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
